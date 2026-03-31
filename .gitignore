@@ -1,0 +1,17 @@
+# Terraform & Secrets (CRITICAL)
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+.env
+secret.tfvars
+
+# Windows / OS specific
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
