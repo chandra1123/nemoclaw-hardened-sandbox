@@ -1,0 +1,15 @@
+Evidence for Linux Control Groups (cgroups).
+
+cgroups are a Linux kernel feature that limits, accounts for, and isolates the resource usage (CPU, memory, disk I/O, network, etc.) of a collection of processes.
+
+In the article, cgroups are mentioned for resource limits in the sandboxing architecture.
+
+Source: Linux kernel documentation and Wikipedia - https://en.wikipedia.org/wiki/Cgroups
+
+cgroups provide:
+- Resource limiting: Set limits on CPU, memory, etc.
+- Prioritization: Control resource allocation.
+- Accounting: Track resource usage.
+- Control: Freeze/thaw groups of processes.
+
+This validates the article's reference to cgroup resource limits as a control mechanism.

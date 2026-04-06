@@ -1,0 +1,11 @@
+Evidence for Matryoshka principle in security architecture.
+
+The Matryoshka principle, named after Russian nesting dolls, refers to layered security defenses where each layer provides an additional barrier against threats. This is a fundamental concept in defense in depth strategies.
+
+In the context of the article, it describes nesting isolation layers: GCP VPC → Ubuntu VM → Docker container → K3s cluster → isolated pods.
+
+Source: Defense in depth - https://en.wikipedia.org/wiki/Defense_in_depth_(computing)
+
+Defense in depth is a security strategy that employs multiple layers of security controls to protect assets. If one layer fails, others provide backup protection.
+
+This validates the article's use of nested orchestration as a security approach.

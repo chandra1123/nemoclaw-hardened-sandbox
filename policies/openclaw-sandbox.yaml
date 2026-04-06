@@ -1,0 +1,28 @@
+# NVIDIA NemoClaw Hardened Sandbox Policy
+# Part 1: Secure & Cost-Effective AI Agents Series
+# Author: chandra1123
+
+# Pattern: Zero-Trust "Deny-by-Default" Egress
+# This policy intercepts network requests at the kernel level via OpenShell.
+
+network_policy:
+  # The "Gold Standard" for Zero Trust
+  default_action: deny
+
+  # Explicitly Whitelisted Endpoints (The Agent's "Skills")
+  allow:
+    # Allow the agent to pull NodeJS dependencies
+    - host: registry.npmjs.org
+      port: 443
+    # Allow the agent to pull Python dependencies
+    - host: pypi.org
+      port: 443
+    - host: files.pythonhosted.org
+      port: 443
+    # Optional: Allow access to GitHub for code retrieval
+    - host: github.com
+      port: 443
+
+# Architect's Note: 
+# This policy ensures that even if an agent is compromised via prompt injection, 
+# it cannot exfiltrate data to an unapproved Command & Control (C2) server.

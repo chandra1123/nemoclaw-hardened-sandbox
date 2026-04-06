@@ -1,0 +1,18 @@
+Evidence for Zero-Trust Egress policies.
+
+Zero-trust security model assumes no implicit trust, requiring verification for every access request. In network security, zero-trust egress means no default outbound connectivity; all outbound traffic must be explicitly allowed.
+
+In the article, zero-trust egress whitelisting prevents agent exfiltration.
+
+Source: Zero Trust Security Model - https://en.wikipedia.org/wiki/Zero_trust_security_model
+
+Key principles:
+- Never trust, always verify.
+- Assume breach.
+- Use least privilege access.
+
+In practice, this is implemented through network policies (e.g., Kubernetes NetworkPolicies, firewall rules) that deny all outbound traffic by default and allow only specific destinations.
+
+OpenShell implements this through declarative network policies that block unknown hosts and require operator approval for new connections.
+
+This confirms the article's approach to preventing unauthorized egress.

@@ -1,0 +1,21 @@
+Evidence for trade-offs in rootless vs standard Docker.
+
+The article discusses trade-offs between security and functionality, specifically rootless vs standard Docker.
+
+Rootless Docker:
+- Runs without root privileges.
+- Better security as it reduces attack surface.
+- Limitations: Cannot use certain kernel features, networking restrictions, performance overhead.
+
+Standard Docker:
+- Requires root access.
+- Full functionality and performance.
+- Higher security risk if compromised.
+
+Source: Docker documentation on rootless mode - https://docs.docker.com/engine/security/rootless/
+
+In the context of the article, rootless Docker provides better isolation but may break agent functionality, while standard Docker allows full capabilities but increases risk.
+
+This validates the article's discussion of trade-offs in rapid prototyping.
+
+Additionally, observability for detecting escapes in nested environments requires monitoring across multiple layers, which adds complexity and cost.

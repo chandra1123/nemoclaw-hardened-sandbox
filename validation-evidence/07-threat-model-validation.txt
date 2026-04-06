@@ -1,0 +1,20 @@
+Evidence for threat model validation.
+
+The article focuses on threats specific to autonomous AI agents:
+- Agent-triggered exfiltration: Agents accessing and sending sensitive data.
+- Lateral movement through nested container boundaries: Escaping from one isolation layer to another.
+- Cross-layer kernel escape: Breaking out of sandboxing mechanisms.
+- Unauthorized egress from sandboxed execution environments.
+
+These are valid threats for AI agents, which can execute arbitrary code and make decisions dynamically.
+
+Source: AI Safety and Security research, such as papers on AI agent sandboxing and containment.
+
+Examples:
+- AI agents can be prompted to exfiltrate data or attempt jailbreaks.
+- Container escape techniques are well-documented (e.g., CVE databases).
+- Kernel exploits can allow privilege escalation.
+
+The article's in-scope threats align with real risks in AI agent deployment, while out-of-scope items (supply chain, physical compromise) are appropriately excluded as they are broader infrastructure concerns.
+
+This validates the threat model's focus on agent-specific risks.

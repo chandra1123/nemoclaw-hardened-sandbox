@@ -1,0 +1,13 @@
+Evidence for NVIDIA OpenShell framework.
+
+Source: GitHub Repository - https://github.com/NVIDIA/OpenShell
+
+Summary: OpenShell is an open-source runtime for executing autonomous AI agents in sandboxed environments with kernel-level isolation. It combines sandbox runtime controls and declarative YAML policies to prevent unauthorized file access, data exfiltration, and uncontrolled network activity.
+
+Key features:
+- Sandboxing using Landlock filesystem isolation, seccomp BPF filtering, and network namespaces.
+- Policy engine using OPA (Open Policy Agent) for declarative policies.
+- Gateway for managing sandboxes and providers.
+- Support for various AI agents like Claude Code, OpenCode, Codex, OpenClaw.
+
+This confirms the article's reference to OpenShell as the underlying sandboxing framework for NemoClaw's execution environment.

@@ -1,0 +1,23 @@
+Evidence for feasibility of the described layered architecture.
+
+The article proposes a five-layer Matryoshka stack:
+1. GCP Cloud VPC (network segmentation)
+2. Ubuntu VM (physical host)
+3. Docker Engine (container runtime)
+4. Nested K3s Cluster (orchestration)
+5. OpenShell Pod (agent execution)
+
+Feasibility assessment:
+
+- GCP VPC: Standard cloud network isolation. Provides air-gapping via segmentation.
+- Ubuntu VM: Common Linux distribution for cloud instances.
+- Docker Engine: Container runtime, supports "linger" mode for non-root users.
+- K3s: Lightweight Kubernetes distribution that can run inside a Docker container (Docker-in-Docker or DinD).
+- OpenShell Pod: OpenShell uses Kubernetes CRDs for sandbox management, so running in a K3s pod is feasible.
+
+Sources:
+- K3s documentation: https://k3s.io/ - supports running in containers.
+- Docker documentation: Supports nested containerization.
+- OpenShell architecture: Uses Kubernetes for sandbox orchestration.
+
+While complex, this nested setup is technically possible and provides multiple isolation boundaries.

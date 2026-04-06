@@ -1,0 +1,13 @@
+Evidence for NVIDIA NemoClaw existence and description.
+
+Source: GitHub Repository - https://github.com/NVIDIA/NemoClaw
+
+Summary: NemoClaw is an open-source reference stack for running OpenClaw always-on assistants safely. It provides a CLI for managing sandboxed OpenClaw agents in OpenShell environments, with features like guided onboarding, hardened blueprints, state management, messaging bridges, routed inference, and layered protection.
+
+Key features:
+- Sandboxed execution with Landlock, seccomp, and network namespace isolation.
+- Routed inference through NVIDIA Endpoints or other providers.
+- Declarative network policies for egress control.
+- Single CLI for orchestration.
+
+This matches the article's description of NemoClaw as a framework for building autonomous AI agents with tool integration and execution capabilities.
